@@ -15,6 +15,7 @@
     "lint:fix": "oxlint --fix"
   },
   "dependencies": {
+    "@google/model-viewer": "^4.4.0",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.1",
     "tailwindcss": "^4.3.5"
