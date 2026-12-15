@@ -18,7 +18,7 @@ export default defineConfig({
     },
     {
       provider: fontProviders.fontsource(),
-      name: "Yarndings 12",
+      name: "Yarndings 12 Charted",
       cssVariable: "--font-symbols",
     },
     {
