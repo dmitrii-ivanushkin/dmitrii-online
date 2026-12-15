@@ -3,7 +3,7 @@ import ThemeIcon from "./ThemeIcon.astro";
 import AnimatedLogo from "./AnimatedLogo.tsx";
 ---
 
-<header class="grid grid-cols-[auto_auto] justify-center items-center py-8 gap-x-8 gap-y-4 sm:flex sm:gap-16 mx-auto max-w-xs sm:max-w-full">
+<header class="grid grid-cols-[auto_auto] justify-center items-center py-8 gap-x-8 sm:flex sm:gap-16 mx-auto max-w-xs sm:max-w-full">
   <a class="text-xl sm:text-2xl flex items-center" href="/">
     <AnimatedLogo client:load transition:persist />
   </a>
@@ -11,7 +11,7 @@ import AnimatedLogo from "./AnimatedLogo.tsx";
     <ThemeIcon />
   </div>
   <nav
-    class="col-span-2 flex justify-center items-center sm:order-1"
+    class="col-span-2 flex items-center sm:order-1"
     aria-label="Main navigation"
   >
     <ul class="flex gap-8 py-3 px-6">
