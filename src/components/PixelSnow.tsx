@@ -418,7 +418,7 @@ export default function PixelSnow({
   flakeSize = 1,
   pixelSize = 3,
   depth = 0.6,
-  brightness = 1,
+  brightness = 0.35,
   glow = 1,
   twinkle = 0.35,
   accumulate = false,
