@@ -18,13 +18,13 @@ export default function AnimatedLogo() {
 
   return (
     <>
-      <span className="font-symbols w-8 text-center text-yellow-600 dark:text-yellow-400">
+      <span className="font-symbols w-8 text-center text-orange-800 dark:text-orange-300">
         {symbols[i]}
       </span>
-      <span className="font-pixel tracking-widest text-yellow-600 dark:text-yellow-400">
+      <span className="font-pixel tracking-widest text-orange-800 dark:text-orange-300">
         Dmitrii Ivanushkin
       </span>
-      <span className="font-symbols w-8 text-center text-yellow-600 dark:text-yellow-400">
+      <span className="font-symbols w-8 text-center text-orange-800 dark:text-orange-300">
         {symbols[symbols.length - i - 1]}
       </span>
     </>

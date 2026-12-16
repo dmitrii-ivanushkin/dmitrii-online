@@ -5,10 +5,14 @@ Built with Astro, React, and Tailwind CSS.
 
 ## Usage
 
-Start the development server:
+Install dependencies and create your local environment file:
 
 ```sh
 pnpm install
+cp .env.example .env
+```
+
+```sh
 pnpm dev
 ```
 

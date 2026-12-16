@@ -447,7 +447,8 @@ export default function PixelSnow({
   }, []);
 
   const settings: Settings = {
-    color: isDark ? "#b8e6fe" : "#055c8c",
+    // Tailwind sky-300 / sky-800, matching the interactive accents.
+    color: isDark ? "oklch(82.8% 0.111 230.318)" : "oklch(44.3% 0.11 240.79)",
     variant: Math.max(0, VARIANTS.indexOf(variant)),
     density: clamp(density, 0, 1),
     speed,
